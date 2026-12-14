@@ -1,0 +1,61 @@
+
+
+
+## DOCUMENTATION ========================================================================
+/// er diagram 
+-- ready to implement
+- edit when needed
+- [done]
+
+//- readme
+this contains specs, features, tech stack, 
+
+readme contents;
+Project Title	Application name
+Overview	What the application does
+Problem Statement	What problem it addresses
+Features	Main application functionalities
+Screenshots	Images of the actual application
+Technologies	Programming languages, frameworks, database
+Database Design	ER diagram and brief explanation
+Installation	How to install and run locally
+Usage	How to use the application
+Project Structure	Explanation of important folders
+Future Improvements	Features you intend to add later
+
+
+
+//database doc
+	Explains tables, columns, constraints and relationships
+
+//Software Requirements Specification (SRS)
+- 	Defines what the software should do
+
+//User Manual	
+- Explains how users operate the application
+
+//Technical Documentation --
+	Explains architecture and implementation decisions
+
+
+
+//DEV ==========================================
+wireframes 
+- mostly there [done]
+
+>>> feature doc - soon
+
+
+
+//ACTUAL CODING -====================================================
+>>> setup db
+>>> setup project folder n connect to github
+>>> visitor homepage, login
+
+>>> user home, user profile
+>>> collection main page
+
+>>> view collection,, add items
+>>> edit collection traits
+
+>>> edit item

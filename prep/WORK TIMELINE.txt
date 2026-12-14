@@ -1,0 +1,64 @@
+/// start of light prep, 9 dec =======================================================================
+### 9-12
+research hosting
+supabase can hold images in the image bucket, each image max 250kb
+
+predefined datatypes:
+price - number
+date obtained - date
+name - string
+description - long string 
+image - 250kb max
+
+
+custom traits;
+dropdown of strings
+raw string
+number
+date
+boolean
+
+//follow the prompts from eg excel, how to write the datatype
+
+
+/// did wireframe mockups, decided on datatypes
+
+//table schema;
+collection table - just collection user, name , description
+custom attributes table - for which collection, state the datatype, attribute name n data from custom attribute value
+custom attribute value - state the items that have it, hold data for the types of number, string, date, dropdown
+dropdown options - options for dropdown type, the option id will be referenced by custom attribute value
+items - the individual items. this table has ALL items across ALL collections. has image, name, etc. the custom fields r referenced to custom attribute table.
+
+
+
+
+# let supabase auth do it, it uses email , can do password reset. use row level security
+
+
+LCBembFgiL6WNuMJ
+db password - portfolio_project_01
+
+
+
+// 10/12;
+did the draft of prep doc, this will go in the readme
+-- made the er diagram, ready for implement
+
+
+// 11dec--------------
+made wireframe from visitor page n login
+ideas for sidebar [later removed]
+
+layout for visitor, user home page, edit collection attributes,
+ view collection, edit item/new item, sidebar items,
+
+// 14 dec
+- doing feature doc [made]
+-- setting up project folder
+
+
+
+
+//actual coding starts 16 dec======================================================================================
+-- tbc

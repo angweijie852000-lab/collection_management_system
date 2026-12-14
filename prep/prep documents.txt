@@ -1,0 +1,40 @@
+specifications; ----------------------------------------------------------
+show user all their items in a collection
+let user see easily all their items and manage them
+
+as a portfolio project, only uses free tier of hosting platform, limit in db size (issue only from images)
+
+
+
+feature list;----------------------------------------------------------
+user login to make account
+user start collection
+define the collection attributes, some are predefined but user can add other traits of the hobby
+see all items clearly, use pagination to load items
+filter the items based on the custom traits
+edit those traits
+
+
+
+
+
+tech stack;----------------------------------------------------------
+supabase db, with login authentication
+render.com for frontend n backend hosting
+react vite js, web app
+styling will be custom
+
+ai assistance in coding details
+
+
+dev roadmap;----------------------------------------------------------
+16 dec  - start of coding
+20 dec - frontend n backend framework done, hosting tested on render with connection to github
+30 dec - skeleton of working login, start a collection, define the collection traits
+17 jan - add items to collection, collection view page
+30 jan - edit items n traits
+15 feb - filter items
+28feb - styling
+
+
+

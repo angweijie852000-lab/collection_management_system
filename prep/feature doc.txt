@@ -1,0 +1,90 @@
+++++++++++ FEATURE DOCUMENT +++++++++++++++++
+
+
+//user create account
+- purpose : so they can access the collection anyway. or because its a web app
+-user action: go to visitor page, signup, then login
+-system behaviour :take email n password, put into supabase (all frontend will call backend api and backend controllers talk to db directly). then prompt user to login 
+-input validations; valid email? no repeating user account with the same email
+- db interaction ; update user table, new user will have the user id with required email n password
+-error handling; on invalid input, reject . backend will respond n frontend will display issue
+
+
+
+
+//user edit profile
+- purpose; change password, view number of collections, total items
+- user action; user click on change password, prompt for new password, user enters, db updates
+- system behaviour: supabase will manage the password
+- input validation; must not be the same as original password
+- db interaction:  done through supabase authentication
+- error handling:  backend sends response to frontend, frontend shows rejected msg
+
+
+
+
+//user create collection
+- purpose; start a new collection
+- user action; click on button to start new collection
+- system behaviour: move to page to input collection attributes, including custom attributes
+- input validation; fields in the db should allow null values, if null, frontend can display something like '-'
+- db interaction: create a row of the collection, its users, and the corresponding table to attribute
+- error handling: nil
+
+
+
+//editing collection attributes
+- purpose; change something in custom attributes or make new or edit the dropdown options
+- user action; select via ui, edit button on collection overview
+- system behaviour:  take input, send to backend, edit the db
+ # behaviour when editing attribute of collection with items already inside;
+-- when changing name of attribute, display name just changes as child tables refer to a option id instead of the actual name
+-- but if they are changing the attribute type, the values table can still hold the old attribute. frontend should tell users about this as if they change back, the old data will still be there
+-- user shouldnt delete attributes but just change the attribute type instead, so that attribute values can keep the old data (if user changes their mind again)
+- input validation; non-empty strings for name n description
+- db interaction: update the corresponding row
+- error handling: reject at frontend
+
+
+//add item to collection
+- purpose; add new item to collection
+- user action; click new item, input data
+- system behaviour: system move to page for inputs
+- input validation; check , for most fields, to be non empty (price field may be empty)
+- db interaction: add data to row, images have to be handled in the image bucket
+- error handling: reject empty fields in frontend
+
+
+
+
+//viewing the items, searching n filtering
+- purpose; so user can see how many of that type or if they have something
+- user action; insert their filter or search input in the collection view page
+- system behaviour: frontend may be able to handle but if using pagination, should be able to download everything for this to work [only here where pagination is not used]. search input may be a db request, but filter also could be 
+- input validation; check if db is not changed during this process
+- db interaction: do a get request
+- error handling: notify if no result found
+
+
+
+
+
+//edit item
+- purpose; change stats of item
+- user action; edit button on collection view page when viewing item, key inputs in edit item page
+- system behaviour: move to new page, open inputs
+- input validation; check for required fields to be non empty
+- db interaction: update db row
+- error handling:  reject in frontend if required fields empty
+
+
+
+//delete item, collection, account
+- purpose; delete the item, collection itself, account itself
+- user action; on the editing pages, below there is marked danger zone for user to delete thing
+- system behaviour: the delete button will be clicked, user must type in their passsword to authorize the deletion
+- input validation; user validate with their password
+- db interaction: delete item. for parent table, delete child as well
+- error handling:  reject invalid password when authorizing
+
+
