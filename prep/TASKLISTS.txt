@@ -43,13 +43,13 @@ Future Improvements	Features you intend to add later
 wireframes 
 - mostly there [done]
 
->>> feature doc - soon
+- feature doc -  [done]
 
 
 
 //ACTUAL CODING -====================================================
->>> setup db
->>> setup project folder n connect to github
+-- setup db [done]
+-- setup project folder n connect to github [done]
 >>> visitor homepage, login
 
 >>> user home, user profile

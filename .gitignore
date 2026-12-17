@@ -6,6 +6,8 @@ node_modules/
 .env.*
 
 # Allow example environment files
+.env
+.env.*
 !.env.example
 
 # Build outputs

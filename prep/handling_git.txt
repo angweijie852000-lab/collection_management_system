@@ -1,0 +1,274 @@
+YOUR GITHUB REPO:
+angweijie852000-lab
+ur phone microsoft authenticator has the otp for that account
+
+running frontend;
+PS C:\Users\Ang Wei Jie\Desktop\resume\portfolio\UNIVERSAL_COLLECTION_MANAGEMENT\FRONTEND> npm run dev
+
+running backend;
+PS C:\Users\Ang Wei Jie\Desktop\resume\portfolio\UNIVERSAL_COLLECTION_MANAGEMENT\BACKEND> npm run dev
+
+
+pushing to git; ==================================================
+
+- save all files 
+git add .
+git commit -m "the commmit here"
+ git push origin main
+
+## ur on remote main, online is the actual/true main
+
+
+
+// doing this ============================================
+
+Certainly, sir. Here's a reusable setup procedure for your future projects, from creating the project folder to uploading it to GitHub.
+
+# **Project setup and GitHub workflow**
+
+## **Part 1 — Create the project folder**
+
+**1. Create the root folder**
+
+```
+mkdir UNIVERSAL_COLLECTION_MANAGEMENT
+cd UNIVERSAL_COLLECTION_MANAGEMENT
+```
+
+**2. Initialise Git**
+
+```
+git init
+```
+
+**3. Create frontend and backend folders**
+
+```
+mkdir frontend
+mkdir backend
+```
+
+Your initial structure:
+
+```
+UNIVERSAL_COLLECTION_MANAGEMENT/
+│
+├── frontend/
+├── backend/
+└── .gitignore
+```
+
+## **Part 2 — Set up the frontend**
+
+**4. Create React + Vite application**
+
+```
+cd frontend
+npm create vite@latest . -- --template react
+```
+
+**5. Install dependencies**
+
+```
+npm install
+```
+
+**6. Return to root folder**
+
+```
+cd ..
+```
+
+## **Part 3 — Set up the backend**
+
+**7. Initialise Node.js**
+
+```
+cd backend
+npm init -y
+```
+
+**8. Install dependencies**
+
+```
+npm install express cors dotenv @supabase/supabase-js
+```
+
+**9. Install Nodemon**
+
+```
+npm install -D nodemon
+```
+
+**10. Create backend directories**
+
+```
+mkdir src
+mkdir src/config src/routes src/controllers src/services src/middleware
+```
+
+**11. Return to root folder**
+
+```
+cd ..
+```
+
+## **Part 4 — Configure Git**
+
+**12. Create&#x20;**`.gitignore`**&#x20;in the root folder**
+
+```
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+
+# Allow example environment files
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Logs
+*.log
+```
+
+**13. Stage all files**
+
+```
+git add .
+```
+
+**14. Create your first commit**
+
+```
+git commit -m "Initial project setup"
+```
+
+## **Part 5 — Create GitHub repository**
+
+**15. Create a repository on GitHub**
+
+Go to [GitHub – Create a new repository](https://github.com/new?utm_source=chatgpt.com).
+
+- Enter repository name.
+- Choose Public or Private.
+- Do not initialise with a README, `.gitignore` or licence if you already have a local project.
+- Create repository.
+
+**16. Connect your local project to GitHub**
+
+Copy your repository URL.
+
+```
+git branch -M main
+git remote add origin YOUR_REPOSITORY_URL
+```
+
+Example:
+
+```
+git remote add origin https://github.com/yourusername/collection_management_system.git
+```
+
+**17. Upload your project**
+
+```
+git push -u origin main
+```
+
+Your project is now on GitHub.
+
+## **Part 6 — Subsequent updates**
+
+Whenever you make changes to your project:
+
+```
+git add .
+git commit -m "Describe your changes"
+git push
+```
+
+Example:
+
+```
+git add .
+git commit -m "Create Express backend server"
+git push
+```
+
+## **Part 7 — Useful Git commands**
+
+| Command                   | Purpose                                 |
+| ------------------------- | --------------------------------------- |
+| `git status`              | Check modified files                    |
+| `git add .`               | Stage all changes                       |
+| `git commit -m "message"` | Save a commit                           |
+| `git push`                | Upload commits                          |
+| `git pull`                | Retrieve and integrate remote changes   |
+| `git fetch`               | Retrieve remote history without merging |
+| `git branch -a`           | View local and remote branches          |
+| `git log --oneline`       | View commit history                     |
+| `git remote -v`           | Check GitHub repository connection      |
+
+## **Part 8 — If GitHub already has files**
+
+If you created a README or other files directly on GitHub before your first push, your histories may be different.
+
+Use:
+
+```
+git fetch origin
+git status -sb
+```
+
+If the branches have diverged, you can integrate the remote history:
+
+```
+git pull --rebase origin main
+```
+
+Then:
+
+```
+git push -u origin main
+```
+
+Resolve any merge conflicts before continuing.
+
+## **Final project checklist**
+
+**Setup progress**
+
+# **0/11**
+
+Root project folder created
+
+Git initialised
+
+Frontend React + Vite installed
+
+Backend Node.js + Express installed
+
+Backend folder structure created
+
+Root .gitignore configured
+
+README.md created
+
+Initial Git commit created
+
+GitHub repository created
+
+Local repository connected to GitHub
+
+Initial push completed
+
+Reset checklist
+
+**My recommendation:** Keep this as your standard project initialization procedure. For each new project, the technology-specific dependencies and folder structure may change, but the general Git workflow remains the same.
+
+Build the foundation properly, then start building features.

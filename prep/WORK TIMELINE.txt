@@ -57,8 +57,15 @@ layout for visitor, user home page, edit collection attributes,
 - doing feature doc [made]
 -- setting up project folder
 
+# now project has the github n folder for backend forntend
+# supabase has db
 
 
 
 //actual coding starts 16 dec======================================================================================
--- tbc
+--
+
+
+17 dec;
+- debug page change, fix dupe react folder project
+- worked on fullstack of register /login
