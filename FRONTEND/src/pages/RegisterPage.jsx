@@ -3,7 +3,10 @@ import { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import HomeButton from '../assets/HomeButton';
 import FormInput from '../assets/FormInput';
-import authService from '../../../BACKEND/src/services/authService';
+//import authService from '../../../BACKEND/src/services/authService';
+import { register } from '../../../BACKEND/src/api/account_api';
+const API_BASE = `${import.meta.env.VITE_API_BASE_URL}/api`; //take from frontend env, link to backend
+
 function RegisterPage() {
 
     const navigate = useNavigate();
@@ -26,6 +29,7 @@ function RegisterPage() {
         }));
     }
 
+    //change this so that it goes to api instead
     async function handleSubmit(e) {
         e.preventDefault();
 
@@ -39,7 +43,7 @@ function RegisterPage() {
         setLoading(true);
 
         try {
-            await authService.register(
+            await register(
                 formData.email,
                 formData.password
             );

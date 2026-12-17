@@ -1,4 +1,6 @@
-
+//this script methods i want to move to api
+/***
+ * 
 const API_URL = import.meta.env.VITE_API_URL;
 
 const authService = {
@@ -42,3 +44,6 @@ const authService = {
 };
 
 export default authService;
+
+ */
+

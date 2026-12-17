@@ -2,6 +2,8 @@ import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import FormInput from '../assets/FormInput';
 import HomeButton from '../assets/HomeButton';
+const API_BASE = `${import.meta.env.VITE_API_BASE_URL}/api`; //take from frontend env, link to backend
+
 function LoginPage() {
 
     const [formData, setFormData] = useState({
@@ -18,6 +20,7 @@ function LoginPage() {
         }));
     }
 
+        //change this so that it goes to api instead
    async  function handleSubmit(e) {
         e.preventDefault();
 

@@ -69,3 +69,7 @@ layout for visitor, user home page, edit collection attributes,
 17 dec;
 - debug page change, fix dupe react folder project
 - worked on fullstack of register /login
+- drafted api- routes - controller
+
+-- now frontend is linked to backend
+-- now can register
